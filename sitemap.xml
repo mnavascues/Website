@@ -1,31 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mnavascues.github.io/Website/ShortCV.html</loc>
-    <lastmod>2026-02-19T15:35:34.607Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mnavascues.github.io/Website/News.html</loc>
-    <lastmod>2026-02-19T15:35:34.607Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mnavascues.github.io/Website/posts/AIEM2025.html</loc>
-    <lastmod>2026-02-19T15:35:34.614Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mnavascues.github.io/Website/posts/DEVOCGEN.html</loc>
-    <lastmod>2026-02-19T15:35:34.614Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mnavascues.github.io/Website/FullCV.html</loc>
+    <loc>https://mnavascues.github.io/Website/index.html</loc>
     <lastmod>2026-04-23T06:55:21.500Z</lastmod>
   </url>
   <url>
-    <loc>https://mnavascues.github.io/Website/Contact.html</loc>
-    <lastmod>2026-05-22T08:55:17.383Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mnavascues.github.io/Website/posts/PCIwebinar.html</loc>
+    <loc>https://mnavascues.github.io/Website/posts/DEVOCGEN.html</loc>
     <lastmod>2026-02-19T15:35:34.614Z</lastmod>
   </url>
   <url>
@@ -37,7 +17,27 @@
     <lastmod>2026-02-19T15:35:34.606Z</lastmod>
   </url>
   <url>
-    <loc>https://mnavascues.github.io/Website/index.html</loc>
+    <loc>https://mnavascues.github.io/Website/Contact.html</loc>
+    <lastmod>2026-05-22T08:55:17.383Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mnavascues.github.io/Website/FullCV.html</loc>
     <lastmod>2026-04-23T06:55:21.500Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mnavascues.github.io/Website/News.html</loc>
+    <lastmod>2026-02-19T15:35:34.607Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mnavascues.github.io/Website/ShortCV.html</loc>
+    <lastmod>2026-02-19T15:35:34.607Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mnavascues.github.io/Website/posts/AIEM2025.html</loc>
+    <lastmod>2026-02-19T15:35:34.614Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mnavascues.github.io/Website/posts/PCIwebinar.html</loc>
+    <lastmod>2026-02-19T15:35:34.614Z</lastmod>
   </url>
 </urlset>
