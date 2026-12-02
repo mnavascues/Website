@@ -7,3 +7,15 @@
 *_files/
 *.rmarkdown
 **/*.quarto_ipynb
+*.html
+_preprints.qmd
+_journal_articles.qmd
+_book_chapters.qmd
+_thesis.qmd
+_conference_proceedings.qmd
+_software.qmd
+_data.qmd
+_oral_presentations.qmd
+_oral_presentations_coauthor.qmd
+_posters.qmd
+database_backup.csv

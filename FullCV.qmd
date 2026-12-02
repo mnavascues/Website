@@ -13,6 +13,8 @@ date: today
 
 {{< include _projects.qmd >}}
 
+# PRODUCTION
+
 ## Publications
 
 ### citation statistics
@@ -51,7 +53,7 @@ date: today
 
 {{< include _data.qmd >}}
 
-## Conferences
+## Presentations
 
 ### oral communications
 
@@ -65,4 +67,114 @@ date: today
 ### posters
 
 {{< include _posters.qmd >}}
+
+### seminars
+
+{{< include _seminars.qmd >}}
+
+# PROFESIONAL ACTIVITIES
+
+## Administrative duties
+
+2025--present
+: Elected member at the INRAE-ECODIV Division **scientific board**
+
+2025--present
+: Member of the *Peer Community In Evolutionary Biology* **managing board** and *Peer Community Journal* **editorial board**
+
+2024--present
+: Co-coordinator of "Réseau génétique" (*Genetics network*) at the INRAE-ECODIV Division
+
+2014--2016
+: Elected member at the UMR CBGP **department board** (*conseil d'unité*)
+
+
+## Evaluation
+
+### Publications
+
+#### journals
+
+{{< include _evaluation_articles.qmd >}}
+
+#### open peer-review
+
+{{< include _evaluation_articles_open.qmd >}}
+
+
+### Projects
+
+{{< include _evaluation_projects.qmd >}}
+
+
+
+### Researchers
+
+{{< include _evaluation_researchers.qmd >}}
+
+
+
+## Teaching
+
+### teaching materials
+
+{{< include _teaching_materials.qmd >}}
+
+### courses
+
+#### professional
+
+{{< include _courses_professional.qmd >}}
+
+#### university
+
+{{< include _courses_university.qmd >}}
+
+
+### supervision and mentoring
+
+#### postdoc
+
+{{< include _supervision_postdoc.qmd >}}
+
+#### doctoral
+
+{{< include _supervision_thesis.qmd >}}
+
+#### master
+
+{{< include _supervision_master.qmd >}}
+
+#### other
+
+{{< include _supervision_other.qmd >}}
+
+
+## Professional Development
+
+### training
+
+
+{{< include _courses_taken.qmd >}}
+
+
+### conferences
+
+{{< include _conferences_attended.qmd >}}
+
+
+# EDUCATION
+
+{{< include _education.qmd >}}
+
+## Studentships
+
+
+<!--10/2001--09/2004-->
+2001--2004
+: **PhD University of East Anglia studentship** three competitive awards each year
+
+<!-- 10/2000--06/2001 -->
+2000--2001
+: **Erasmus exchange studentship** University of East Anglia
 
